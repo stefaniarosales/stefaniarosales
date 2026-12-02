@@ -50,10 +50,15 @@
 
 ### Habilidades blandas
 
-<img src="./assets/CREATIVIDAD.gif" width="100">
-<img src="./assets/ADAPTACION.gif" width="100">
-<img src="./assets/TRABAJOEEQUIPO.gif" width="160">
-<img src="./assets/RESOLUCIONDEPROBLEMAS.gif" width="210">
+![Creatividad](https://img.shields.io/badge/Creatividad-7C8DF1?style=for-the-badge)
+![Atención al detalle](https://img.shields.io/badge/Atenci%C3%B3n_al_detalle-FF6B5E?style=for-the-badge)
+![Adaptabilidad](https://img.shields.io/badge/Adaptabilidad-FFD7E0?style=for-the-badge)
+![Trabajo en equipo](https://img.shields.io/badge/Trabajo_en_equipo-1E225A?style=for-the-badge)
+
+![Comunicación efectiva](https://img.shields.io/badge/Comunicaci%C3%B3n_efectiva-FFC38B?style=for-the-badge)
+![Resolución de problemas](https://img.shields.io/badge/Resoluci%C3%B3n_de_problemas-7C8DF1?style=for-the-badge)
+![Pensamiento crítico](https://img.shields.io/badge/Pensamiento_cr%C3%ADtico-FF6B5E?style=for-the-badge)
+![Aprendizaje continuo](https://img.shields.io/badge/Aprendizaje_continuo-1E225A?style=for-the-badge)
 
 <br/>
 
