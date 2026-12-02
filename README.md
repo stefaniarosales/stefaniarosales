@@ -1,64 +1,71 @@
 
-## <span style="font-size:18px"><img src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/hello.gif" width="30px"> ¡Hola! Soy Stefania</span> <img src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/starw.gif" width="30px">
-<img align='right'  padding-top="2000px" width="30%" src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/working.gif" alt="Working gif">
+## <img src="./assets/hello.gif" width="30"> ¡Hola! Soy Stefania <img src="./assets/starw.gif" width="30">
 
-<span style="font-size:10px"><img src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/eye.gif" width="20px"> Me especializo en el diseño y desarrollo de interfaces web, con el objetivo de crear experiencias de usuario intuitivas y eficientes.  
-<img src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/planta.gif" width="20px">Actualmente estoy sumergida en el mundo de React, JavaScript y frameworks CSS, buscando siempre nuevas formas de expresar mi creatividad.  
-<img src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/heart.gif" width="20px">Me encantaría colaborar en proyectos que desafíen mis límites y me permitan aprender de otros desarrolladores.  
-<img src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/thunder.gif" width="20px">Un dato curioso: ¡Soy una amante del café y la buena música! Me inspiran a crear código elegante y eficiente.</span>
-### <span style="font-size:16px">Skills <img src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/skills.gif" width="120px"></span>
+<img align="right" width="30%" src="./assets/working.gif" alt="Working gif">
 
-### <span style="font-size:10px" >técnicas </span>
+<img src="./assets/eye.gif" width="20"> Soy estudiante de **Diseño Gráfico Digital en la Universidad Tecnológica Nacional (UTN)**. Me apasionan la creatividad, la comunicación visual y el diseño.
+
+<img src="./assets/planta.gif" width="20"> Combino mis conocimientos en desarrollo frontend con mi formación artística para crear experiencias visuales atractivas y funcionales.
+
+<img src="./assets/heart.gif" width="20"> En este espacio comparto mis proyectos, aprendizajes y exploraciones creativas.
+<br/>
+
+### Skills <img src="./assets/skills.gif" width="110">
+
+<br/>
+
+### Herramientas de diseño
 
 <p>
-
-  <span style="display: inline-block; margin-right: 10px;">
-    <img src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/css.png" width="30"/>
-  </span>
-  
-  <span style="display: inline-block; margin-right: 10px;">
-    <img src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/html.png" width="30"/>
-  </span>
-  
-  <span style="display: inline-block; margin-right: 10px;">
-    <img src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/react.png" width="35"/>
-  </span>
-  <span style="display: inline-block; margin-right: 10px;">
-    <img src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/js.png" width="35"/>
-  </span>
-  <span style="display: inline-block; margin-right: 10px;">
-    <img src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/git.png" width="35"/>
-  </span>
-  <span style="display: inline-block; margin-right: 10px;">
-    <img src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/github.png" width="35"/>
-  </span>
-  <span style="display: inline-block; margin-right: 10px;">
-    <img src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/styled-componets.svg" width="35"/>
-  </span>
-  <span style="display: inline-block; margin-right: 10px;">
-    <img src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/ai.png" width="35"/>
-  </span>
-  <span style="display: inline-block; margin-right: 10px;">
-    <img src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/ps.png" width="35"/>
-  </span>
-  <span style="display: inline-block; margin-right: 10px;">
-    <img src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/figma.png" width="25"/>
-  </span>
+  <img src="./assets/ai.png" width="40" alt="Adobe Illustrator"/>
+  &nbsp;&nbsp;
+  <img src="./assets/ps.png" width="40" alt="Adobe Photoshop"/>
+  &nbsp;&nbsp;
+  <img src="./assets/Adobe_InDesign_CC_icon.svg.png" width="40" alt="Adobe InDesign"/>
+  &nbsp;&nbsp;
+  <img src="./assets/Figma-logo.svg.png" height="40" alt="Figma"/>
 </p>
 
-### <span style="font-size:10px">blandas</span>
+<br/>
 
-<img src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/CREATIVIDAD.gif" width="100px">
-<img src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/ADAPTACION.gif" width="100px">
-<img src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/TRABAJOEEQUIPO.gif" width="160px">
-<img src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/RESOLUCIONDEPROBLEMAS.gif" width="210px">
+### Tecnologías web
 
+<p>
+  <img src="./assets/html.png" width="35" alt="HTML"/>
+  &nbsp;&nbsp;
+  <img src="./assets/css.png" width="35" alt="CSS"/>
+  &nbsp;&nbsp;
+  <img src="./assets/js.png" width="35" alt="JavaScript"/>
+  &nbsp;&nbsp;
+  <img src="./assets/react.png" width="35" alt="React"/>
+  &nbsp;&nbsp;
+  <img src="./assets/styled-componets.svg" width="35" alt="Styled Components"/>
+  &nbsp;&nbsp;
+  <img src="./assets/git.png" width="35" alt="Git"/>
+  &nbsp;&nbsp;
+  <img src="./assets/github.png" width="35" alt="GitHub"/>
+</p>
 
-### <span style="font-size:16px">Cómo contactarme:</span> <img src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/message.gif" width="30px">
+<br/>
 
-[<img width="30px" src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/instagram.png" alt="Instagram logo">](https://www.instagram.com/stefisua/)   [<img width="30px" src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/likedin.png" alt="LinkedIn logo">](https://www.linkedin.com/in/stefaniarosales/)   [<img width="32px" src="https://github.com/stefaniarosales/stefaniarosales/blob/main/assets/gmail.png" alt="GitHub logo">](https://gmail.com/mail) 
+### Habilidades blandas
 
-![Stefania's GitHub stats](https://github-readme-stats.vercel.app/api?username=stefaniarosales&show_icons=true) [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=stefaniarosales&layout=compact)](https://github.com/stefaniarosales/github-readme-stats)
+<img src="./assets/CREATIVIDAD.gif" width="100">
+<img src="./assets/ADAPTACION.gif" width="100">
+<img src="./assets/TRABAJOEEQUIPO.gif" width="160">
+<img src="./assets/RESOLUCIONDEPROBLEMAS.gif" width="210">
+
+<br/>
+
+### Cómo contactarme: <img src="./assets/message.gif" width="30">
+
+[<img width="30" src="./assets/instagram.png" alt="Instagram">](https://www.instagram.com/stefisua/)
+&nbsp;
+[<img width="30" src="./assets/likedin.png" alt="LinkedIn">](https://www.linkedin.com/in/stefaniarosales/)
+&nbsp;
+[<img width="32" src="./assets/gmail.png" alt="Gmail">](https://gmail.com/mail)
+
+<br/>
 
 
 
