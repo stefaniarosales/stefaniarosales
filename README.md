@@ -66,7 +66,7 @@
 
 [<img width="30" src="./assets/instagram.png" alt="Instagram">](https://www.instagram.com/stefisua/)
 &nbsp;
-[<img width="30" src="./assets/likedin.png" alt="LinkedIn">](https://www.linkedin.com/in/stefaniarosales/)
+[<img width="30" src="./assets/Linkedin.png" alt="LinkedIn">](https://www.linkedin.com/in/stefaniarosales/)
 &nbsp;
 [<img width="32" src="./assets/gmail.png" alt="Gmail">](https://gmail.com/mail)
 
